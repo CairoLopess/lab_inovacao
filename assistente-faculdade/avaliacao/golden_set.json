@@ -1,0 +1,38 @@
+[
+  {
+    "pergunta": "Quando começa e termina o 1o semestre de 2026?",
+    "resposta_esperada": "O 1o semestre de 2026 começa em 02/03/2026 e termina em 04/07/2026."
+  },
+  {
+    "pergunta": "Quando começa e termina o 2o semestre de 2026?",
+    "resposta_esperada": "O 2o semestre de 2026 começa em 04/08/2026 e termina em 05/12/2026."
+  },
+  {
+    "pergunta": "Qual média preciso ter para ser aprovado sem precisar fazer exame final?",
+    "resposta_esperada": "Para ser aprovado sem exame final, o aluno precisa atingir média 7,0, resultante da média aritmética entre o grau 01 e grau 02."
+  },
+  {
+    "pergunta": "Até quando posso fazer ajuste de matrícula no 1o semestre de 2026?",
+    "resposta_esperada": "O período para ajuste de disciplinas do 1o semestre de 2026 vai de 02/02 até 07/03. Alterações fora desse prazo não são realizadas em hipótese alguma."
+  },
+  {
+    "pergunta": "Como faço para cancelar minha matrícula?",
+    "resposta_esperada": "Para cancelar a matrícula, o aluno deve ir à Secretaria Acadêmica, ter quitado todos os valores de mensalidade até o mês do cancelamento, falar com a Coordenação de Curso e ter a aprovação da direção."
+  },
+  {
+    "pergunta": "Qual é o e-mail da secretaria acadêmica e da ouvidoria?",
+    "resposta_esperada": "O e-mail da Secretaria Acadêmica é secretaria@amf.edu.br e o da Ouvidoria é ouvidoria@amf.edu.br."
+  },
+  {
+    "pergunta": "Quando é o período de inscrição do PROUNI 2026/1?",
+    "resposta_esperada": "O período de inscrição do PROUNI 2026/1 é de 26/01 a 29/01. O resultado da 1a chamada e entrega de documentação ocorre de 03/02 a 13/02."
+  },
+  {
+    "pergunta": "Quais cursos de graduação a AMF oferece?",
+    "resposta_esperada": "A AMF oferece os cursos de Administração, Sistemas de Informação, Direito, Ciências Contábeis, Bacharelado em Ontopsicologia, Licenciatura em Pedagogia, Tecnólogo em Hotelaria e Ciências Gastronômicas."
+  },
+  {
+    "pergunta": "Qual é o telefone e endereço da faculdade?",
+    "resposta_esperada": "A AMF está localizada na Estrada Recanto Maestro, nº 338, Distrito Recanto Maestro, Restinga Seca-RS, CEP 97200-000. O telefone é +55 55 3302-4331 e o e-mail geral é amf@amf.edu.br."
+  }
+]
